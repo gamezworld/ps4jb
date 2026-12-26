@@ -4,7 +4,7 @@ Static WebKit jailbreak host for **PS4 9.00 - 14.05** loading **GoldHEN v2.4b19*
 
 ## Live Host
 
-https://x-f1reball-x.github.io/ps4-jb/
+(https://gamezworld.github.io/ps4jb/)
 
 1. Power on the console (not Rest Mode).
 2. Open the link above in the PS4 browser.
