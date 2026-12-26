@@ -1,0 +1,15 @@
+﻿CACHE MANIFEST
+# rev 44
+
+index.html
+f.ttf
+goldhen.bin
+rpc_worker.js
+../img.jpg
+../project-logo.png
+
+NETWORK:
+*
+
+FALLBACK:
+index.html index.html
